@@ -26,7 +26,17 @@
 - **Filtro de Notificações & Relatório Minimalista**:
   - Retém notificações de apps distrativos em um resumo silencioso e exibe tempo de tela, orçamentos diários, bloqueios, impulsos vencidos e sequência de dias (*streak*).
 
-## Como Compilar e Instalar
+## Download Direto no Android (APK)
+
+- **Download direto pelo navegador**: [FullFocus-v1.0.0-debug.apk](https://github.com/ThiagoRufo/FullFocus/raw/main/releases/FullFocus-v1.0.0-debug.apk)
+- **Pelo Termux**:
+```bash
+termux-setup-storage
+curl -L -o ~/storage/downloads/FullFocus-v1.0.0-debug.apk https://github.com/ThiagoRufo/FullFocus/raw/main/releases/FullFocus-v1.0.0-debug.apk
+```
+Depois abra o arquivo `FullFocus-v1.0.0-debug.apk` na pasta **Downloads** do celular para instalar.
+
+## Como Compilar do Código-Fonte
 
 ```bash
 ./gradlew testDebugUnitTest assembleDebug
